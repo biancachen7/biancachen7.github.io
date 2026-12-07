@@ -138,6 +138,8 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.6rem,3vw,2.1rem);m
 .proj h3{font-family:var(--serif);font-size:1.08rem;font-weight:600;margin-bottom:8px}
 .proj p{font-size:.94rem;color:var(--ink-soft);flex:1}
 .tags{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px}
+.proj-link{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-weight:600;font-size:.92rem;display:flex;align-items:center;gap:8px}
+.proj-link svg{width:16px;height:16px;fill:currentColor;flex-shrink:0}
 .tags span{font-family:var(--mono);font-size:.7rem;background:var(--accent-soft);color:var(--accent);padding:3px 9px;border-radius:99px}
  
 /* ---------- Skills ---------- */
@@ -255,19 +257,19 @@ footer{padding:36px 0;text-align:center;color:var(--ink-soft);font-size:.85rem}
         <p class="job-meta">Dec 2025 – Jul 2026<br>Taipei, Taiwan</p>
       </div>
       <ul>
-        <li>Analyzed multi-store sales and inventory data using <b>Excel</b> to identify demand patterns, inventory inefficiencies, and stockout risks</li>
-        <li>Applied <b>ABC analysis</b> and developed recurring performance reports, contributing to a <span class="metric">15%</span> reduction in stockouts, <span class="metric">12%</span> improvement in inventory turnover, and <span class="metric">5%</span> increase in overall sales</li>
+        <li>Extracted and integrated sales and inventory data across multiple stores using <b>SQL</b>, applying <b>demand forecasting</b> to identify demand patterns, stockout risks, and inventory imbalances</li>
+        <li>Recommended <b>inventory optimization strategies</b> based on sales and demand analysis, reducing stockouts by <span class="metric">15%</span>, improving inventory turnover by <span class="metric">12%</span>, and contributing to <span class="metric">5%</span> sales growth</li>
       </ul>
     </article>
  
     <article class="job">
       <div class="job-head">
-        <h3>E-commerce Analyst<small>CHARLES &amp; KEITH · Fashion E-commerce</small></h3>
+        <h3>Data Analyst, E-commerce<small>CHARLES &amp; KEITH Ltd. · Fashion E-commerce</small></h3>
         <p class="job-meta">Dec 2024 – Apr 2025<br>Taipei, Taiwan</p>
       </div>
       <ul>
-        <li>Analyzed <b>customer engagement and conversion funnel data</b> using Excel and conducted pre-post campaign analysis, contributing to approximately <span class="metric">10%</span> sales growth within one month</li>
-        <li>Improved order tracking and processing workflows, reducing order handling time by approximately <span class="metric">50%</span> and increasing operational efficiency</li>
+        <li>Conducted <b>e-commerce funnel analysis</b> and ad hoc analysis using <b>Python</b> to evaluate customer behavior, website traffic, click-through rates (CTR), and conversion performance</li>
+        <li>Developed and maintained <b>interactive Tableau dashboards</b>, conducted <b>A/B testing</b> and campaign performance analysis, and delivered insights to stakeholders, contributing to <span class="metric">10%</span> sales growth in one month</li>
       </ul>
     </article>
  
@@ -277,10 +279,8 @@ footer{padding:36px 0;text-align:center;color:var(--ink-soft);font-size:.85rem}
         <p class="job-meta">Jul 2024 – Oct 2024<br>Taipei, Taiwan</p>
       </div>
       <ul>
-        <li>Queried, cleaned, and analyzed <span class="metric">100K+</span> records of global user and product data using <b>SQL and MongoDB</b>, supporting cross-market analytics and data-driven product decisions</li>
-        <li>Designed and analyzed <b>A/B experiments</b> on subscription pricing across <span class="metric">14+</span> global markets, measuring revenue, trial signups, and paid conversion rates to evaluate product strategies</li>
-        <li>Applied <b>K-Means clustering</b> to identify distinct user segments and analyzed engagement across <span class="metric">30+</span> app features to uncover behavioral patterns and inform product decisions</li>
-        <li>Developed recurring <b>SQL and MongoDB-based performance reports</b> to track feature usage, campaign engagement, and key product metrics for cross-market teams</li>
+        <li>Designed <b>A/B tests</b> across <span class="metric">14+</span> global markets to evaluate subscription pricing using revenue, trial signups, and paid conversion metrics</li>
+        <li>Applied <b>K-Means clustering</b> and <b>Apriori association rule mining</b> to identify user behavior patterns and feature associations, contributing to a <span class="metric">7%</span> churn reduction across 3+ apps</li>
       </ul>
     </article>
  
@@ -291,7 +291,6 @@ footer{padding:36px 0;text-align:center;color:var(--ink-soft);font-size:.85rem}
       </div>
       <ul>
         <li>Launched an Instagram-based storefront and managed the full order workflow, treating it as my <b>first end-to-end analytics lab</b></li>
-        <li>Modeled unit economics from cost structures (materials, packaging, transport) to set profitable, data-driven pricing</li>
         <li>Tracked Instagram engagement and transaction records to identify high-performing content and optimize product mix and promotional timing</li>
       </ul>
     </article>
@@ -305,19 +304,28 @@ footer{padding:36px 0;text-align:center;color:var(--ink-soft);font-size:.85rem}
     <h2>Featured Projects</h2>
     <div class="proj-grid">
       <div class="proj">
-        <h3>⭐ MICHELIN Guide Star Classification &amp; Price Analysis</h3>
-        <p>End-to-end Python machine learning workflow on 19,720 restaurant records. Logistic Regression and Gradient Boosting models built with scikit-learn, evaluated via ROC-AUC, and interpreted with SHAP and NLP (TF-IDF).</p>
-        <div class="tags"><span>Python</span><span>scikit-learn</span><span>pandas</span><span>Machine Learning</span><span>SHAP</span><span>NLP (TF-IDF)</span></div>
+        <h3>🎬 Movie Budget Forecasting</h3>
+        <p>Ridge Regression model in Python predicting production budgets for 2,666 films. Reduced median absolute percentage error from 74.0% to 55.4% against two baseline models, evaluated reliability with residual analysis and prediction intervals, and implemented the model in MySQL using stored procedures.</p>
+        <div class="tags"><span>Python</span><span>Ridge Regression</span><span>MySQL</span><span>Prediction Intervals</span></div>
+        <a class="proj-link" href="https://github.com/biancachen7/movie-budget-forecaster" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub</a>
       </div>
       <div class="proj">
-        <h3>📈 Time Series Forecasting of Taiwan 0050 ETF Prices Using ARIMA</h3>
-        <p>ARIMA forecasting model in R on two years of daily 0050 ETF prices. Model structure determined through stationarity analysis and ACF/PACF, validated with AIC/BIC, residual diagnostics, and white noise testing.</p>
-        <div class="tags"><span>R</span><span>ARIMA</span><span>Time Series</span><span>Forecasting</span><span>Model Evaluation</span></div>
+        <h3>⭐ MICHELIN Star Prediction</h3>
+        <p>Logistic Regression and Gradient Boosting models in Python predicting MICHELIN star status from 19,720 restaurant records. Improved ROC-AUC from 0.88 to 0.93 by comparing feature sets with cross validation, and used SHAP and permutation importance to identify the most important features.</p>
+        <div class="tags"><span>Python</span><span>scikit-learn</span><span>Gradient Boosting</span><span>SHAP</span></div>
+        <a class="proj-link" href="https://github.com/biancachen7/michelin-stars-analysis" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub</a>
       </div>
       <div class="proj">
-        <h3>🦁 Search System for Animals in Taipei Municipal Zoo</h3>
-        <p>Interactive animal information search system built in R Shiny for Taipei Municipal Zoo data. Users search any animal to retrieve its classification, characteristics, and living habits.</p>
-        <div class="tags"><span>R</span><span>R Shiny</span><span>Interactive App</span><span>Data Wrangling</span></div>
+        <h3>🦁 Taipei Zoo Search App</h3>
+        <p>Interactive R Shiny application that makes Taipei Zoo animal information accessible, with interactive search and filtering features to help users locate and explore animal records in a single interface.</p>
+        <div class="tags"><span>R</span><span>R Shiny</span><span>Interactive App</span></div>
+        <a class="proj-link" href="https://github.com/biancachen7/taipei-zoo-animal-explorer" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub</a>
+      </div>
+      <div class="proj">
+        <h3>📈 ETF Price Forecasting (ARIMA)</h3>
+        <p>ARIMA model in R on two years of daily Taiwan 0050 ETF prices, applying stationarity analysis, differencing, and ACF/PACF to identify candidate models. Compared model fit using AIC/BIC and assessed forecast reliability through residual diagnostics and white-noise tests.</p>
+        <div class="tags"><span>R</span><span>ARIMA</span><span>Time Series</span><span>Forecasting</span></div>
+        <a class="proj-link" href="https://github.com/biancachen7/0050-sarima-forecast" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub</a>
       </div>
     </div>
   </div>
